@@ -21,3 +21,7 @@ Claude Code la carga sola; se activa cuando pides crear o arreglar una escena de
 - [Aseprite](https://www.aseprite.org/) (se usa su CLI: `aseprite -b --script ...`).
 - Python 3 para `build_hd.py`, y ffmpeg para el video del mapa.
 - Las escenas leen un `personaje.png` (sprite del protagonista) desde la carpeta de salida; no viene en el repo, pon el tuyo.
+
+## Licencia
+
+MIT. Ver `LICENSE`.
